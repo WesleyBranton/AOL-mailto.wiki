@@ -1,1 +1,1 @@
-Welcome to the AOL-mailto wiki!
+Welcome to the AOL mailto add-on wiki!
